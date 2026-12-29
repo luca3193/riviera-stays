@@ -1,0 +1,10 @@
+{
+  "updated": "2026-12-29",
+  "note": "Inserire qui gli intervalli occupati. Le date sono incluse dal giorno start fino al giorno prima di end (check-out escluso).",
+  "homes": {
+    "terratetto-seaview": [],
+    "holiday-hub": [],
+    "terratetto": [],
+    "heart-of-la-spezia": []
+  }
+}
